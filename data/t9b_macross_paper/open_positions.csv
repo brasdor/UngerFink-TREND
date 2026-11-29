@@ -1,2 +1,2 @@
 position_id,symbol,entry_date,as_of_date,entry_price,stop_loss,bars_held,bars_remaining,atr_at_entry,funding_at_entry,fast_ema_at_entry,slow_ema_at_entry,risk_amount_usdt,qty
-1000RATSUSDT_1795608000000,1000RATSUSDT,2026-11-25,2026-11-27,0.01084,0.01184,9,26,0.0005,0.011164,0.01131916,0.0113245,43.5477,43547.7485625
+1000RATSUSDT_1795608000000,1000RATSUSDT,2026-11-25,2026-11-28,0.01084,0.01184,15,20,0.0005,0.011164,0.01131916,0.0113245,43.5477,43547.7485625
