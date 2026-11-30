@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "trend_regime": "BEAR",
   "funding_regime": "NEUTRAL",
   "vol_multiplier": 1.25,
@@ -13,12 +13,12 @@
     "S8": 0.15
   },
   "allocator_version": "v4_ci",
-  "breadth_raw": 3.45,
-  "breadth_ema3": 3.5401,
+  "breadth_raw": 3.79,
+  "breadth_ema3": 3.6666,
   "funding_raw": -8.164e-05,
-  "funding_ema5": -8.127e-05,
+  "funding_ema5": -8.139e-05,
   "last_trend_switch": "2026-11-05",
   "last_funding_switch": "2026-11-28",
   "btc_above_ema200": false,
-  "vol_percentile": 96.0
+  "vol_percentile": 94.8
 }

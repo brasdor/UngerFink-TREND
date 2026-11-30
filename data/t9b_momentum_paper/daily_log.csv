@@ -157,3 +157,4 @@ run_date,event,detail,equity
 2026-11-27,MTM,"MTM  unrealized_pnl=$+219.33  (+2.05%)  mtm_equity=$10,905.89  days_since_rebal=7",10905.8894
 2026-11-28,MTM,"MTM  unrealized_pnl=$+91.06  (+0.85%)  mtm_equity=$10,777.62  days_since_rebal=8",10777.6190
 2026-11-29,MTM,"MTM  unrealized_pnl=$-49.19  (-0.46%)  mtm_equity=$10,637.37  days_since_rebal=9",10637.3734
+2026-11-30,MTM,"MTM  unrealized_pnl=$-242.66  (-2.27%)  mtm_equity=$10,443.90  days_since_rebal=10",10443.9024
