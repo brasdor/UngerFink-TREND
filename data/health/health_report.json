@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T08:08:58.845129+00:00",
+  "generated_at": "2026-11-30T08:12:00.747855+00:00",
   "checks": {
     "ohlcv_staleness_spot": {
       "status": "pass",
@@ -75,8 +75,8 @@
       "n_findings": 1
     },
     "equity_reconciliation": {
-      "status": "pass",
-      "n_findings": 0
+      "status": "fail",
+      "n_findings": 1
     },
     "stopout_rate_elevated": {
       "status": "fail",
@@ -7597,12 +7597,12 @@
       "severity": "CRITICAL",
       "system": "funding_refresh_job",
       "check": "funding_refresh_job_dead",
-      "message": "no commit to funding_rates/ in 169.7h (threshold 26h) -- the self-hosted runner or cron job that refreshes funding appears to be dead, not just serving stale data",
+      "message": "no commit to funding_rates/ in 169.8h (threshold 26h) -- the self-hosted runner or cron job that refreshes funding appears to be dead, not just serving stale data",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
       "status": "open",
       "evidence": {
-        "age_hours": 169.7
+        "age_hours": 169.8
       },
       "suggested_action": "Check the funding refresh host: is the self-hosted runner online (Settings -> Actions -> Runners) or is the cron job still scheduled and succeeding?",
       "run_date": "2026-11-30"
@@ -7643,52 +7643,69 @@
       "run_date": "2026-10-21"
     },
     {
+      "id": "Candidate12:equity_reconciliation",
+      "severity": "WARNING",
+      "system": "Candidate12",
+      "check": "equity_reconciliation",
+      "message": "state.json paper_equity_usdt=$58,552.69 vs. equity_curve.csv's last paper_equity=$59,083.13 (diff $530.44)",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "status": "open",
+      "evidence": {
+        "state_equity": 58552.6923,
+        "curve_equity": 59083.13,
+        "diff": 530.437699999995
+      },
+      "suggested_action": "Check whether equity_curve.csv and state.json are being written by the same run, or one is stale.",
+      "run_date": "2026-11-30"
+    },
+    {
       "id": "Candidate12:flat_window_momentum_invalidated:ACXUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "ACXUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "ACXUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-10-08",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "ACXUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:COSUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "COSUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "COSUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "COSUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:DUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "DUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "DUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "DUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:FLATUSDT",
@@ -7711,144 +7728,160 @@
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "HFTUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "HFTUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-10-08",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "HFTUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:HIGHUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "HIGHUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "HIGHUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "HIGHUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:ICXUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "ICXUSDT: zero range over the full 60-bar formation window as of 2026-11-13 -- excluded from ranking",
+      "message": "ICXUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "ICXUSDT",
-        "formation": 60
+        "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-13"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:MBOXUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "MBOXUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "MBOXUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "MBOXUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:NFPUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "NFPUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "NFPUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "NFPUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:SCRTUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "SCRTUSDT: zero range over the full 60-bar formation window as of 2026-11-13 -- excluded from ranking",
+      "message": "SCRTUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "SCRTUSDT",
+        "formation": 90
+      },
+      "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
+      "run_date": "2026-11-29"
+    },
+    {
+      "id": "Candidate12:flat_window_momentum_invalidated:STGUSDT",
+      "severity": "WARNING",
+      "system": "Candidate12",
+      "check": "flat_window_momentum_invalidated",
+      "message": "STGUSDT: zero range over the full 60-bar formation window as of 2026-11-27 -- excluded from ranking",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "status": "open",
+      "evidence": {
+        "symbol": "STGUSDT",
         "formation": 60
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-13"
+      "run_date": "2026-11-27"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:STORJUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "STORJUSDT: zero range over the full 60-bar formation window as of 2026-11-13 -- excluded from ranking",
+      "message": "STORJUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "STORJUSDT",
-        "formation": 60
+        "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-13"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:TONUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "TONUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "TONUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "TONUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate12:flat_window_momentum_invalidated:VANRYUSDT",
       "severity": "WARNING",
       "system": "Candidate12",
       "check": "flat_window_momentum_invalidated",
-      "message": "VANRYUSDT: zero range over the full 90-bar formation window as of 2026-11-15 -- excluded from ranking",
+      "message": "VANRYUSDT: zero range over the full 90-bar formation window as of 2026-11-29 -- excluded from ranking",
       "first_seen": "2026-10-08",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-29",
       "status": "open",
       "evidence": {
         "symbol": "VANRYUSDT",
         "formation": 90
       },
       "suggested_action": "Likely a SETTLING futures contract; check data/exchange_status_cache.json.",
-      "run_date": "2026-11-15"
+      "run_date": "2026-11-29"
     },
     {
       "id": "Candidate19:flat_window_proximity_invalidated:ACXUSDT",
@@ -8531,12 +8564,12 @@
       "severity": "WARNING",
       "system": "forward_snapshots",
       "check": "oi_log_stale",
-      "message": "open-interest 5m log last bar is 169.6h old (threshold 26h); the API only back-fills ~41h",
+      "message": "open-interest 5m log last bar is 169.7h old (threshold 26h); the API only back-fills ~41h",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
       "status": "open",
       "evidence": {
-        "age_hours": 169.6
+        "age_hours": 169.7
       },
       "suggested_action": "Run tools/oi_snapshot.py on the funding host (docs/RISKOFF_OI_FORWARD_PREREG.md).",
       "run_date": "2026-11-30"
@@ -8546,13 +8579,13 @@
       "severity": "WARNING",
       "system": "forward_snapshots",
       "check": "snapshot_stale",
-      "message": "'dominance' snapshot last succeeded 169.7h ago (threshold 26h) -- vintage history for this series is being lost",
+      "message": "'dominance' snapshot last succeeded 169.8h ago (threshold 26h) -- vintage history for this series is being lost",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
       "status": "open",
       "evidence": {
         "source": "dominance",
-        "age_hours": 169.7
+        "age_hours": 169.8
       },
       "suggested_action": "Check the funding-host job log and that source's URL.",
       "run_date": "2026-11-30"
@@ -8562,13 +8595,13 @@
       "severity": "WARNING",
       "system": "forward_snapshots",
       "check": "snapshot_stale",
-      "message": "'epu' snapshot last succeeded 169.7h ago (threshold 26h) -- vintage history for this series is being lost",
+      "message": "'epu' snapshot last succeeded 169.8h ago (threshold 26h) -- vintage history for this series is being lost",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
       "status": "open",
       "evidence": {
         "source": "epu",
-        "age_hours": 169.7
+        "age_hours": 169.8
       },
       "suggested_action": "Check the funding-host job log and that source's URL.",
       "run_date": "2026-11-30"
@@ -8578,13 +8611,13 @@
       "severity": "WARNING",
       "system": "forward_snapshots",
       "check": "snapshot_stale",
-      "message": "'gpr' snapshot last succeeded 169.7h ago (threshold 26h) -- vintage history for this series is being lost",
+      "message": "'gpr' snapshot last succeeded 169.8h ago (threshold 26h) -- vintage history for this series is being lost",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
       "status": "open",
       "evidence": {
         "source": "gpr",
-        "age_hours": 169.7
+        "age_hours": 169.8
       },
       "suggested_action": "Check the funding-host job log and that source's URL.",
       "run_date": "2026-11-30"
@@ -8594,13 +8627,13 @@
       "severity": "WARNING",
       "system": "forward_snapshots",
       "check": "snapshot_stale",
-      "message": "'stablecoins' snapshot last succeeded 169.7h ago (threshold 26h) -- vintage history for this series is being lost",
+      "message": "'stablecoins' snapshot last succeeded 169.8h ago (threshold 26h) -- vintage history for this series is being lost",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
       "status": "open",
       "evidence": {
         "source": "stablecoins",
-        "age_hours": 169.7
+        "age_hours": 169.8
       },
       "suggested_action": "Check the funding-host job log and that source's URL.",
       "run_date": "2026-11-30"
