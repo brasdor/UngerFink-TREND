@@ -1113,3 +1113,6 @@ run_date,event,symbol,detail,entry_price,initial_stop,risk_amount,equity
 2026-11-29,SIGNAL_SKIPPED,SOL/USDT,duplicate_cross_system
 2026-11-29,SIGNAL_SKIPPED,ZEC/USDT,duplicate_cross_system
 2026-11-29,SIGNAL_SKIPPED,NEAR/USDT,duplicate_cross_system
+2026-11-30,SIGNAL_SKIPPED,SOL/USDT,duplicate_cross_system
+2026-11-30,SIGNAL_SKIPPED,ZEC/USDT,duplicate_cross_system
+2026-11-30,SIGNAL_SKIPPED,NEAR/USDT,duplicate_cross_system
