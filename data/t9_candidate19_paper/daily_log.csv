@@ -95,3 +95,4 @@ run_date,event,detail,equity
 2026-11-28,RUN,"closed=0 opened=0 skipped=0 open_now=20 equity=$62,175.55 dd=-6.48%",62175.5507
 2026-11-29,RUN,"closed=0 opened=0 skipped=0 open_now=20 equity=$62,175.55 dd=-6.48%",62175.5507
 2026-11-30,RUN,"closed=0 opened=0 skipped=159 open_now=20 equity=$62,175.55 dd=-6.48%",62175.5507
+2026-12-01,RUN,"closed=0 opened=0 skipped=0 open_now=20 equity=$62,175.55 dd=-6.48%",62175.5507

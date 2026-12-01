@@ -1,15 +1,15 @@
 {
   "system_name": "T9_CANDIDATE12_MOMENTUM",
-  "timestamp_utc": "2026-11-30T08:11:17.926101+00:00",
+  "timestamp_utc": "2026-12-01T08:11:08.750681+00:00",
   "status": "OK",
   "candidate_id": "12",
   "open_positions": 20,
-  "closed_equity_usdt": 58552.692288573504,
-  "drawdown_pct": -8.437566615529422,
-  "portfolio_heat_pct": 5.1954492729334545,
-  "reserved_margin_pct": 20.252250027024207,
-  "entries_this_run": 6,
-  "closes_this_run": 6,
-  "skipped_this_run": 90,
+  "closed_equity_usdt": 58552.6923,
+  "drawdown_pct": -8.437566597661107,
+  "portfolio_heat_pct": 5.195449271919568,
+  "reserved_margin_pct": 20.252250023072,
+  "entries_this_run": 0,
+  "closes_this_run": 0,
+  "skipped_this_run": 0,
   "paper_only": true
 }
