@@ -1,6 +1,6 @@
 {
   "_comment": "symbol -> {status, venue, delivery_date, fetched_at}. Refreshed by tools/health/refresh_exchange_status_cache.py, one bulk exchangeInfo call per venue. fapi.binance.com is geo-blocked from CI, so this is a local/manual-run cache, not a daily CI job -- see its docstring. tools/health/run_checks.py's check_exchange_status() only reads this.",
-  "fetched_at": "2026-11-30T20:45:20.808350+00:00",
+  "fetched_at": "2026-12-01T18:35:32.097121+00:00",
   "symbols": {
     "ETHBTC": {
       "status": "TRADING",
@@ -18783,6 +18783,21 @@
       "delivery_date": null
     },
     "TTWOBUSDT": {
+      "status": "TRADING",
+      "venue": "spot",
+      "delivery_date": null
+    },
+    "TENCENTBUSDT": {
+      "status": "TRADING",
+      "venue": "spot",
+      "delivery_date": null
+    },
+    "MINIMAXBUSDT": {
+      "status": "TRADING",
+      "venue": "spot",
+      "delivery_date": null
+    },
+    "ZHIPUBUSDT": {
       "status": "TRADING",
       "venue": "spot",
       "delivery_date": null
