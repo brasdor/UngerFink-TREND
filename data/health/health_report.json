@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T08:11:42.204409+00:00",
+  "generated_at": "2026-12-01T11:41:43.808095+00:00",
   "checks": {
     "ohlcv_staleness_spot": {
       "status": "pass",
