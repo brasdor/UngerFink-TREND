@@ -1,18 +1,18 @@
 {
   "stablecoins": {
-    "last_success_utc": "2026-12-01T18:35:31+00:00",
+    "last_success_utc": "2026-12-02T20:59:39+00:00",
     "detail": "135 rows"
   },
   "epu": {
-    "last_success_utc": "2026-12-01T18:35:31+00:00",
-    "detail": "15309 rows total, sha 73f0b17305"
+    "last_success_utc": "2026-12-02T20:59:39+00:00",
+    "detail": "15310 rows total, sha 4e8f1d6199"
   },
   "gpr": {
-    "last_success_utc": "2026-12-01T18:35:31+00:00",
+    "last_success_utc": "2026-12-02T20:59:41+00:00",
     "detail": "15310 rows, sha 2471de2b94"
   },
   "dominance": {
-    "last_success_utc": "2026-12-01T18:35:32+00:00",
-    "detail": "btc 57.83%"
+    "last_success_utc": "2026-12-02T20:59:49+00:00",
+    "detail": "btc 57.58%"
   }
 }
