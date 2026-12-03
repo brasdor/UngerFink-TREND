@@ -1,1 +1,2 @@
 symbol,signal_ts_ms,signal_close,stop_loss,ema_fast,ema_slow,atr,funding_rate
+BELUSDT,1796155200000,0.08164,0.08471429,0.08212024,0.08212588,0.00153714,0.0001
