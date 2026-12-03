@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T09:44:23.498777+00:00",
+  "generated_at": "2026-12-03T13:44:41.660196+00:00",
   "checks": {
     "ohlcv_staleness_spot": {
       "status": "pass",
@@ -101,12 +101,12 @@
       "severity": "CRITICAL",
       "system": "Candidate 12",
       "check": "heartbeat_36h",
-      "message": "49.5h since last real state.json commit (threshold 36h)",
+      "message": "53.6h since last real state.json commit (threshold 36h)",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "status": "open",
       "evidence": {
-        "age_hours": 49.5
+        "age_hours": 53.6
       },
       "suggested_action": "Check the daily workflow's Actions log.",
       "run_date": "2026-12-03"
@@ -116,12 +116,12 @@
       "severity": "CRITICAL",
       "system": "Candidate 19",
       "check": "heartbeat_36h",
-      "message": "49.5h since last real state.json commit (threshold 36h)",
+      "message": "53.6h since last real state.json commit (threshold 36h)",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "status": "open",
       "evidence": {
-        "age_hours": 49.5
+        "age_hours": 53.6
       },
       "suggested_action": "Check the daily workflow's Actions log.",
       "run_date": "2026-12-03"
