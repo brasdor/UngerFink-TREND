@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T11:13:51.158265+00:00",
+  "generated_utc": "2026-12-03T13:10:29.959628+00:00",
   "regime": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "trend": "BEAR",
     "funding": "NEUTRAL",
     "vol_multiplier": 1.25,
@@ -22,9 +22,9 @@
       "open_positions": 2,
       "closed_trades": 18,
       "kill_switch": false,
-      "unrealized_pnl": 29.95,
+      "unrealized_pnl": 11.17,
       "today_realized_pnl": 0.0,
-      "last_run_date": "2026-11-30"
+      "last_run_date": "2026-12-02"
     },
     "S2": {
       "label": "RSI-MR",
@@ -32,9 +32,9 @@
       "open_positions": 10,
       "closed_trades": 67,
       "kill_switch": false,
-      "unrealized_pnl": -45.08,
+      "unrealized_pnl": 28.400000000000013,
       "today_realized_pnl": -0.0,
-      "last_run_date": "2026-11-30"
+      "last_run_date": "2026-12-02"
     },
     "S3": {
       "label": "ConsecDown",
@@ -44,7 +44,7 @@
       "kill_switch": false,
       "unrealized_pnl": 0.0,
       "today_realized_pnl": 0.0,
-      "last_run_date": "2026-11-30"
+      "last_run_date": "2026-12-02"
     },
     "S5": {
       "label": "Momentum",
@@ -52,29 +52,29 @@
       "open_positions": 22,
       "closed_trades": 11,
       "kill_switch": false,
-      "unrealized_pnl": -145.67669999999998,
+      "unrealized_pnl": -80.86709999999994,
       "today_realized_pnl": 0.0,
-      "last_run_date": "2026-12-01"
+      "last_run_date": "2026-12-03"
     },
     "S6": {
       "label": "VolContraction",
-      "equity": 10068.1063,
-      "open_positions": 3,
-      "closed_trades": 192,
+      "equity": 9791.2802,
+      "open_positions": 0,
+      "closed_trades": 197,
       "kill_switch": false,
-      "unrealized_pnl": -65.2124,
-      "today_realized_pnl": -336.7729,
-      "last_run_date": "2026-11-30"
+      "unrealized_pnl": 0.0,
+      "today_realized_pnl": -276.8261,
+      "last_run_date": "2026-12-02"
     },
     "S7": {
       "label": "MACross",
-      "equity": 9701.6853,
-      "open_positions": 2,
-      "closed_trades": 211,
+      "equity": 9541.3468,
+      "open_positions": 0,
+      "closed_trades": 214,
       "kill_switch": false,
-      "unrealized_pnl": -119.3267,
-      "today_realized_pnl": -160.9252,
-      "last_run_date": "2026-11-30"
+      "unrealized_pnl": 0.0,
+      "today_realized_pnl": -160.3385,
+      "last_run_date": "2026-12-02"
     },
     "S8": {
       "label": "RSI-MR-Funding",
@@ -82,9 +82,9 @@
       "open_positions": 15,
       "closed_trades": 30,
       "kill_switch": false,
-      "unrealized_pnl": -22.1519,
+      "unrealized_pnl": -55.7748,
       "today_realized_pnl": -0.0,
-      "last_run_date": "2026-11-30"
+      "last_run_date": "2026-12-02"
     },
     "Candidate12": {
       "label": "Candidate 12",
@@ -92,7 +92,7 @@
       "open_positions": 20,
       "closed_trades": 81,
       "kill_switch": false,
-      "unrealized_pnl": -625.9200000000001,
+      "unrealized_pnl": -688.6100000000001,
       "today_realized_pnl": 0.0,
       "last_run_date": "2026-12-01"
     },
@@ -102,14 +102,23 @@
       "open_positions": 20,
       "closed_trades": 74,
       "kill_switch": false,
-      "unrealized_pnl": -3452.6600000000003,
+      "unrealized_pnl": -3708.86,
       "today_realized_pnl": 0.0,
       "last_run_date": "2026-12-01"
     }
   },
   "alerts": {
-    "checked_utc": "2026-12-01T11:13:51.182858+00:00",
-    "missed_runs": [],
+    "checked_utc": "2026-12-03T13:10:29.976437+00:00",
+    "missed_runs": [
+      {
+        "system": "Candidate 12",
+        "detail": "53.0h since last real update (threshold 36h)"
+      },
+      {
+        "system": "Candidate 19",
+        "detail": "53.0h since last real update (threshold 36h)"
+      }
+    ],
     "ohlcv_issues": [],
     "suppressed_symbols": [
       "ACXUSDT",
