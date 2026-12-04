@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T13:44:41.660196+00:00",
+  "generated_at": "2026-12-04T16:37:26.430987+00:00",
   "checks": {
     "ohlcv_staleness_spot": {
       "status": "pass",
@@ -84,15 +84,15 @@
     },
     "no_entries_exits_despite_signals": {
       "status": "fail",
-      "n_findings": 3
+      "n_findings": 2
     },
     "forward_snapshots_fresh": {
-      "status": "pass",
-      "n_findings": 0
+      "status": "fail",
+      "n_findings": 5
     },
     "funding_refresh_job_alive": {
-      "status": "pass",
-      "n_findings": 0
+      "status": "fail",
+      "n_findings": 1
     }
   },
   "findings": [
@@ -101,48 +101,82 @@
       "severity": "CRITICAL",
       "system": "Candidate 12",
       "check": "heartbeat_36h",
-      "message": "53.6h since last real state.json commit (threshold 36h)",
+      "message": "80.4h since last real state.json commit (threshold 36h)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
-        "age_hours": 53.6
+        "age_hours": 80.4
       },
       "suggested_action": "Check the daily workflow's Actions log.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "Candidate 19:heartbeat_36h",
       "severity": "CRITICAL",
       "system": "Candidate 19",
       "check": "heartbeat_36h",
-      "message": "53.6h since last real state.json commit (threshold 36h)",
+      "message": "80.4h since last real state.json commit (threshold 36h)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
-        "age_hours": 53.6
+        "age_hours": 80.4
       },
       "suggested_action": "Check the daily workflow's Actions log.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
+    },
+    {
+      "id": "Candidate12:missed_run_single_day",
+      "severity": "CRITICAL",
+      "system": "Candidate12",
+      "check": "missed_run_single_day",
+      "message": "last_run_date=2026-12-01, expected 2026-12-03 -- 2 day(s) behind",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
+      "status": "open",
+      "evidence": {
+        "last_run_date": "2026-12-01",
+        "expected": "2026-12-03",
+        "gap_days": 2
+      },
+      "suggested_action": "Multiple days missed -- check the workflow's recent Actions runs, not just today's.",
+      "run_date": "2026-12-04"
+    },
+    {
+      "id": "Candidate19:missed_run_single_day",
+      "severity": "CRITICAL",
+      "system": "Candidate19",
+      "check": "missed_run_single_day",
+      "message": "last_run_date=2026-12-01, expected 2026-12-03 -- 2 day(s) behind",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
+      "status": "open",
+      "evidence": {
+        "last_run_date": "2026-12-01",
+        "expected": "2026-12-03",
+        "gap_days": 2
+      },
+      "suggested_action": "Multiple days missed -- check the workflow's recent Actions runs, not just today's.",
+      "run_date": "2026-12-04"
     },
     {
       "id": "S5:leverage_cap_breach",
       "severity": "CRITICAL",
       "system": "S5",
       "check": "leverage_cap_breach",
-      "message": "implied leverage 1.24x exceeds configured cap 1.00x (notional $13,201 / equity $10,687)",
+      "message": "implied leverage 1.31x exceeds configured cap 1.00x (notional $14,137 / equity $10,771)",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
-        "implied_leverage": 1.235,
+        "implied_leverage": 1.312,
         "leverage_max": 1.0,
-        "total_notional": 13201.288700000001,
-        "equity": 10686.5635
+        "total_notional": 14137.214199999999,
+        "equity": 10771.2112
       },
       "suggested_action": "Check position sizing -- a leverage breach is a direct liquidation-risk increase versus the T6 sweep this cap was set from.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S6:funding_stale_no_entry:ARKMUSDT",
@@ -231,7 +265,7 @@
       "check": "exchange_status_not_trading",
       "message": "ICX/USDT: exchange status is 'BREAK', not TRADING (delivery: None)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "symbol": "ICX/USDT",
@@ -240,7 +274,22 @@
         "delivery_date": null
       },
       "suggested_action": "Confirmed non-tradable -- exclude from new signals/rankings (see docs/HEALTH_CONTRACT.md); any OPEN position in it needs a decision, not an automatic one.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
+    },
+    {
+      "id": "funding_refresh_job:funding_refresh_job_dead",
+      "severity": "CRITICAL",
+      "system": "funding_refresh_job",
+      "check": "funding_refresh_job_dead",
+      "message": "no commit to funding_rates/ in 43.6h (threshold 26h) -- the self-hosted runner or cron job that refreshes funding appears to be dead, not just serving stale data",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "open",
+      "evidence": {
+        "age_hours": 43.6
+      },
+      "suggested_action": "Check the funding refresh host: is the self-hosted runner online (Settings -> Actions -> Runners) or is the cron job still scheduled and succeeding?",
+      "run_date": "2026-12-04"
     },
     {
       "id": "C19:tradability_state_fix_pending:COSUSDT_2026-10-10_0",
@@ -486,22 +535,6 @@
       "run_date": "2026-11-29"
     },
     {
-      "id": "Candidate12:missed_run_single_day",
-      "severity": "WARNING",
-      "system": "Candidate12",
-      "check": "missed_run_single_day",
-      "message": "last_run_date=2026-12-01, expected 2026-12-02 -- one day appears to have been skipped (not yet 36h stale, so heartbeat_36h won't catch it)",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "open",
-      "evidence": {
-        "last_run_date": "2026-12-01",
-        "expected": "2026-12-02"
-      },
-      "suggested_action": "Check this workflow's Actions log for the missed date; the engine will NOT automatically backfill it (see catch-up proposal in docs/HEALTH_CONTRACT.md follow-ups).",
-      "run_date": "2026-12-03"
-    },
-    {
       "id": "Candidate19:flat_window_proximity_invalidated:ACXUSDT",
       "severity": "WARNING",
       "system": "Candidate19",
@@ -662,36 +695,20 @@
       "run_date": "2026-11-15"
     },
     {
-      "id": "Candidate19:missed_run_single_day",
-      "severity": "WARNING",
-      "system": "Candidate19",
-      "check": "missed_run_single_day",
-      "message": "last_run_date=2026-12-01, expected 2026-12-02 -- one day appears to have been skipped (not yet 36h stale, so heartbeat_36h won't catch it)",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "open",
-      "evidence": {
-        "last_run_date": "2026-12-01",
-        "expected": "2026-12-02"
-      },
-      "suggested_action": "Check this workflow's Actions log for the missed date; the engine will NOT automatically backfill it (see catch-up proposal in docs/HEALTH_CONTRACT.md follow-ups).",
-      "run_date": "2026-12-03"
-    },
-    {
       "id": "S1:csv_not_pandas_parseable:daily_log.csv",
       "severity": "WARNING",
       "system": "S1",
       "check": "csv_not_pandas_parseable",
       "message": "daily_log.csv: plain pd.read_csv() fails (Error tokenizing data. C error: Expected 8 fields in line 949, saw 11\n) -- any consumer using it without on_bad_lines='skip' silently gets nothing",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "file": "daily_log.csv",
         "error": "Error tokenizing data. C error: Expected 8 fields in line 949, saw 11\n"
       },
       "suggested_action": "Confirm every reader of this file passes on_bad_lines='skip' (auto_execute.py already does; send_telegram.py / create_signal_issues.py now do too).",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S1:no_entries_exits_despite_signals",
@@ -700,14 +717,14 @@
       "check": "no_entries_exits_despite_signals",
       "message": "18 signal(s) seen in the last 7d but zero ENTRY/EXIT/REBAL events logged",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "n_signals": 18,
         "window_days": 7
       },
       "suggested_action": "Check the arbitrator / cross-system suppression and the regime weight for this system -- confirm it isn't being silently zeroed out.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S2:csv_not_pandas_parseable:daily_log.csv",
@@ -716,14 +733,14 @@
       "check": "csv_not_pandas_parseable",
       "message": "daily_log.csv: plain pd.read_csv() fails (Error tokenizing data. C error: Expected 8 fields in line 3, saw 9\n) -- any consumer using it without on_bad_lines='skip' silently gets nothing",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "file": "daily_log.csv",
         "error": "Error tokenizing data. C error: Expected 8 fields in line 3, saw 9\n"
       },
       "suggested_action": "Confirm every reader of this file passes on_bad_lines='skip' (auto_execute.py already does; send_telegram.py / create_signal_issues.py now do too).",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S2:flat_window_rsi_invalidated:ACXUSDT",
@@ -955,14 +972,14 @@
       "check": "csv_not_pandas_parseable",
       "message": "daily_log.csv: plain pd.read_csv() fails (Error tokenizing data. C error: Expected 4 fields in line 101, saw 8\n) -- any consumer using it without on_bad_lines='skip' silently gets nothing",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "file": "daily_log.csv",
         "error": "Error tokenizing data. C error: Expected 4 fields in line 101, saw 8\n"
       },
       "suggested_action": "Confirm every reader of this file passes on_bad_lines='skip' (auto_execute.py already does; send_telegram.py / create_signal_issues.py now do too).",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S3:no_entries_exits_despite_signals",
@@ -971,14 +988,14 @@
       "check": "no_entries_exits_despite_signals",
       "message": "77 signal(s) seen in the last 7d but zero ENTRY/EXIT/REBAL events logged",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "n_signals": 77,
         "window_days": 7
       },
       "suggested_action": "Check the arbitrator / cross-system suppression and the regime weight for this system -- confirm it isn't being silently zeroed out.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S3:stopout_rate_elevated",
@@ -987,7 +1004,7 @@
       "check": "stopout_rate_elevated",
       "message": "12/16 of the last 16 exits were stop-outs (75%) -- the S7 rally-whipsaw pattern",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "n_stop": 12,
@@ -995,7 +1012,7 @@
         "fraction": 0.75
       },
       "suggested_action": "Shadow-replay this system's recent entries against current (non-stale) funding/regime data before changing any stop rule.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S5:flat_window_momentum_invalidated:FLATUSDT",
@@ -1039,14 +1056,14 @@
       "check": "csv_not_pandas_parseable",
       "message": "daily_log.csv: plain pd.read_csv() fails (Error tokenizing data. C error: Expected 5 fields in line 74, saw 15\n) -- any consumer using it without on_bad_lines='skip' silently gets nothing",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "file": "daily_log.csv",
         "error": "Error tokenizing data. C error: Expected 5 fields in line 74, saw 15\n"
       },
       "suggested_action": "Confirm every reader of this file passes on_bad_lines='skip' (auto_execute.py already does; send_telegram.py / create_signal_issues.py now do too).",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S6:stopout_rate_elevated",
@@ -1055,7 +1072,7 @@
       "check": "stopout_rate_elevated",
       "message": "14/20 of the last 20 exits were stop-outs (70%) -- the S7 rally-whipsaw pattern",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "n_stop": 14,
@@ -1063,7 +1080,7 @@
         "fraction": 0.7
       },
       "suggested_action": "Shadow-replay this system's recent entries against current (non-stale) funding/regime data before changing any stop rule.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S8:csv_not_pandas_parseable:daily_log.csv",
@@ -1072,14 +1089,14 @@
       "check": "csv_not_pandas_parseable",
       "message": "daily_log.csv: plain pd.read_csv() fails (Error tokenizing data. C error: Expected 4 fields in line 1237, saw 6\n) -- any consumer using it without on_bad_lines='skip' silently gets nothing",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "file": "daily_log.csv",
         "error": "Error tokenizing data. C error: Expected 4 fields in line 1237, saw 6\n"
       },
       "suggested_action": "Confirm every reader of this file passes on_bad_lines='skip' (auto_execute.py already does; send_telegram.py / create_signal_issues.py now do too).",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "S8:flat_window_rsi_invalidated:ACXUSDT",
@@ -1210,37 +1227,21 @@
       "run_date": "2026-10-17"
     },
     {
-      "id": "S8:no_entries_exits_despite_signals",
-      "severity": "WARNING",
-      "system": "S8",
-      "check": "no_entries_exits_despite_signals",
-      "message": "206 signal(s) seen in the last 7d but zero ENTRY/EXIT/REBAL events logged",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03",
-      "status": "open",
-      "evidence": {
-        "n_signals": 206,
-        "window_days": 7
-      },
-      "suggested_action": "Check the arbitrator / cross-system suppression and the regime weight for this system -- confirm it isn't being silently zeroed out.",
-      "run_date": "2026-12-03"
-    },
-    {
       "id": "data/regime_history.csv:frozen_value_detection:vol_mult",
       "severity": "WARNING",
       "system": "data/regime_history.csv",
       "check": "frozen_value_detection",
-      "message": "regime_history.vol_mult has been exactly 1.25 for the last 19 rows -- check the upstream feed, not just this file",
+      "message": "regime_history.vol_mult has been exactly 1.25 for the last 20 rows -- check the upstream feed, not just this file",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "column": "vol_mult",
         "value": 1.25,
-        "run_length": 19
+        "run_length": 20
       },
       "suggested_action": "Check whether the upstream source (e.g. funding cache) is stale.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     },
     {
       "id": "data/regime_history.csv:regime_history_missing_dates",
@@ -1249,7 +1250,7 @@
       "check": "regime_history_missing_dates",
       "message": "1 date(s) missing inside the file's own covered range: ['2026-12-01']",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "dates": [
@@ -1257,7 +1258,86 @@
         ]
       },
       "suggested_action": "Any T9B/candidate run on a missing date fell back to equal weight via get_regime_weight()'s own fallback -- rebuild these rows via the date-sliced re-simulation.",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
+    },
+    {
+      "id": "forward_snapshots:oi_log_stale",
+      "severity": "WARNING",
+      "system": "forward_snapshots",
+      "check": "oi_log_stale",
+      "message": "open-interest 5m log last bar is 43.7h old (threshold 26h); the API only back-fills ~41h",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "open",
+      "evidence": {
+        "age_hours": 43.7
+      },
+      "suggested_action": "Run tools/oi_snapshot.py on the funding host (docs/RISKOFF_OI_FORWARD_PREREG.md).",
+      "run_date": "2026-12-04"
+    },
+    {
+      "id": "forward_snapshots:snapshot_stale:dominance",
+      "severity": "WARNING",
+      "system": "forward_snapshots",
+      "check": "snapshot_stale",
+      "message": "'dominance' snapshot last succeeded 43.6h ago (threshold 26h) -- vintage history for this series is being lost",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "open",
+      "evidence": {
+        "source": "dominance",
+        "age_hours": 43.6
+      },
+      "suggested_action": "Check the funding-host job log and that source's URL.",
+      "run_date": "2026-12-04"
+    },
+    {
+      "id": "forward_snapshots:snapshot_stale:epu",
+      "severity": "WARNING",
+      "system": "forward_snapshots",
+      "check": "snapshot_stale",
+      "message": "'epu' snapshot last succeeded 43.6h ago (threshold 26h) -- vintage history for this series is being lost",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "open",
+      "evidence": {
+        "source": "epu",
+        "age_hours": 43.6
+      },
+      "suggested_action": "Check the funding-host job log and that source's URL.",
+      "run_date": "2026-12-04"
+    },
+    {
+      "id": "forward_snapshots:snapshot_stale:gpr",
+      "severity": "WARNING",
+      "system": "forward_snapshots",
+      "check": "snapshot_stale",
+      "message": "'gpr' snapshot last succeeded 43.6h ago (threshold 26h) -- vintage history for this series is being lost",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "open",
+      "evidence": {
+        "source": "gpr",
+        "age_hours": 43.6
+      },
+      "suggested_action": "Check the funding-host job log and that source's URL.",
+      "run_date": "2026-12-04"
+    },
+    {
+      "id": "forward_snapshots:snapshot_stale:stablecoins",
+      "severity": "WARNING",
+      "system": "forward_snapshots",
+      "check": "snapshot_stale",
+      "message": "'stablecoins' snapshot last succeeded 43.6h ago (threshold 26h) -- vintage history for this series is being lost",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "open",
+      "evidence": {
+        "source": "stablecoins",
+        "age_hours": 43.6
+      },
+      "suggested_action": "Check the funding-host job log and that source's URL.",
+      "run_date": "2026-12-04"
     },
     {
       "id": "futures_universe:symbol_gaps:ZRXUSDT_1d",
@@ -1266,14 +1346,14 @@
       "check": "symbol_gaps",
       "message": "futures universe: ZRXUSDT_1d has 8 missing calendar day(s) inside its own covered history",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "open",
       "evidence": {
         "symbol": "ZRXUSDT_1d",
         "n_gaps": 8
       },
       "suggested_action": "Re-backfill this symbol from the CDN; check for an exchange halt around the gap date(s).",
-      "run_date": "2026-12-03"
+      "run_date": "2026-12-04"
     }
   ]
 }
