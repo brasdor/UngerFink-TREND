@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "trend_regime": "BEAR",
-  "funding_regime": "NEUTRAL",
+  "funding_regime": "LOW",
   "vol_multiplier": 1.25,
   "weights": {
     "S1": 0.05,
-    "S2": 0.1,
-    "S3": 0.05,
+    "S2": 0.15,
+    "S3": 0.1,
     "S5": 0.15,
-    "S6": 0.25,
-    "S7": 0.25,
+    "S6": 0.2,
+    "S7": 0.2,
     "S8": 0.15
   },
   "allocator_version": "v4_ci",
-  "breadth_raw": 4.83,
-  "breadth_ema3": 4.3649,
+  "breadth_raw": 3.45,
+  "breadth_ema3": 3.9066,
   "funding_raw": -3.497e-05,
-  "funding_ema5": -6.294e-05,
+  "funding_ema5": -5.362e-05,
   "last_trend_switch": "2026-11-05",
-  "last_funding_switch": "2026-11-28",
+  "last_funding_switch": "2026-12-03",
   "btc_above_ema200": false,
-  "vol_percentile": 94.0
+  "vol_percentile": 99.6
 }

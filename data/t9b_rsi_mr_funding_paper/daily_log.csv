@@ -9359,3 +9359,40 @@ run_date,event,symbol,detail
 2026-12-02,SIGNAL_SKIPPED,TRUMPUSDT,duplicate_cross_system
 2026-12-02,SIGNAL_SKIPPED,XMRUSDT,duplicate_cross_system
 2026-12-02,SIGNAL_SKIPPED,ZECUSDT,duplicate_cross_system
+2026-12-03,EXIT,FILUSDT,"reason=safety_stop  bars=18  R=-1.000  pnl=$-33.96  equity=$10,282.10"
+2026-12-03,EXIT,SOLUSDT,"reason=safety_stop  bars=18  R=-1.000  pnl=$-33.96  equity=$10,248.14"
+2026-12-03,SIGNAL_SKIPPED,1000CHEEMSUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,1000FLOKIUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,1000SHIBUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,1INCHUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,1MBABYDOGEUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,AGLDUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,APEUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,ARKMUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,ARPAUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,BATUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,BEAMXUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,BELUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,BLURUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,BNTUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,DODOXUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,EIGENUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,ENSUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,FLOWUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,GMXUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,INJUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,IOTXUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,KAVAUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,LTCUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,MEMEUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,MINAUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,NEARUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,ONEUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,QNTUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,RAYSOLUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,RIFUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,RVNUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,SUNUSDT,arbitrator: system_heat_exceeded  sys_heat=509  adding=34  limit=516
+2026-12-03,SIGNAL_SKIPPED,ZECUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,ZILUSDT,duplicate_cross_system
+2026-12-03,SIGNAL_SKIPPED,ZROUSDT,duplicate_cross_system

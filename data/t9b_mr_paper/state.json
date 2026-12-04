@@ -1,10 +1,10 @@
 {
   "system_name": "MR_RSI14_1D_T9B",
   "created_utc": "2026-06-01T09:28:48.389060+00:00",
-  "last_run_date": "2026-12-02",
-  "paper_equity_usdt": 9818.500799999994,
+  "last_run_date": "2026-12-03",
+  "paper_equity_usdt": 9785.676699999995,
   "peak_equity_usdt": 10151.735099999996,
-  "drawdown_pct": -3.2825,
+  "drawdown_pct": -3.6059,
   "kill_switch_triggered": false,
   "open_positions": [
     {
@@ -16,22 +16,9 @@
       "initial_risk_per_unit": 5.194e-05,
       "risk_amount_usdt": 32.824147453124986,
       "qty": 631962.7927055253,
-      "bars_held": 17,
+      "bars_held": 18,
       "atr_at_entry": 1.731e-05,
       "rsi_at_entry": 24.5874
-    },
-    {
-      "position_id": "APEUSDT_20261115",
-      "symbol": "APEUSDT",
-      "entry_date": "2026-11-15",
-      "entry_price": 0.0801,
-      "stop_loss": 0.05407601,
-      "initial_risk_per_unit": 0.02602399,
-      "risk_amount_usdt": 32.824147453124986,
-      "qty": 1261.3034147770954,
-      "bars_held": 17,
-      "atr_at_entry": 0.00867466,
-      "rsi_at_entry": 21.9428
     },
     {
       "position_id": "BNTUSDT_20261115",
@@ -42,7 +29,7 @@
       "initial_risk_per_unit": 0.04227922,
       "risk_amount_usdt": 32.824147453124986,
       "qty": 776.3659654346742,
-      "bars_held": 17,
+      "bars_held": 18,
       "atr_at_entry": 0.01409307,
       "rsi_at_entry": 24.2868
     },
@@ -55,7 +42,7 @@
       "initial_risk_per_unit": 8.578e-05,
       "risk_amount_usdt": 32.736983343749976,
       "qty": 381638.88253380713,
-      "bars_held": 15,
+      "bars_held": 16,
       "atr_at_entry": 2.859e-05,
       "rsi_at_entry": 24.401
     },
@@ -68,7 +55,7 @@
       "initial_risk_per_unit": 7.355e-05,
       "risk_amount_usdt": 32.36787159374998,
       "qty": 440079.8313222295,
-      "bars_held": 11,
+      "bars_held": 12,
       "atr_at_entry": 2.452e-05,
       "rsi_at_entry": 23.1612
     },
@@ -81,7 +68,7 @@
       "initial_risk_per_unit": 0.00413936,
       "risk_amount_usdt": 32.36787159374998,
       "qty": 7819.535288969788,
-      "bars_held": 11,
+      "bars_held": 12,
       "atr_at_entry": 0.00137979,
       "rsi_at_entry": 23.8178
     },
@@ -94,7 +81,7 @@
       "initial_risk_per_unit": 0.01241922,
       "risk_amount_usdt": 32.36787159374998,
       "qty": 2606.2725029228873,
-      "bars_held": 11,
+      "bars_held": 12,
       "atr_at_entry": 0.00413974,
       "rsi_at_entry": 21.7132
     },
@@ -107,7 +94,7 @@
       "initial_risk_per_unit": 0.00068238,
       "risk_amount_usdt": 32.26166442187498,
       "qty": 47278.150622636924,
-      "bars_held": 10,
+      "bars_held": 11,
       "atr_at_entry": 0.00022746,
       "rsi_at_entry": 24.7927
     },
@@ -120,7 +107,7 @@
       "initial_risk_per_unit": 0.86175108,
       "risk_amount_usdt": 32.22790003124998,
       "qty": 37.39815450100739,
-      "bars_held": 7,
+      "bars_held": 8,
       "atr_at_entry": 0.28725036,
       "rsi_at_entry": 24.2283
     },
@@ -133,10 +120,23 @@
       "initial_risk_per_unit": 0.01858677,
       "risk_amount_usdt": 21.477970499999987,
       "qty": 1155.5515293942944,
-      "bars_held": 4,
+      "bars_held": 5,
       "atr_at_entry": 0.00619559,
       "rsi_at_entry": 23.892
+    },
+    {
+      "position_id": "APEUSDT_20261203",
+      "symbol": "APEUSDT",
+      "entry_date": "2026-12-03",
+      "entry_price": 0.0525,
+      "stop_loss": 0.0318445,
+      "initial_risk_per_unit": 0.0206555,
+      "risk_amount_usdt": 32.109251671874986,
+      "qty": 1554.513406689501,
+      "bars_held": 0,
+      "atr_at_entry": 0.00688517,
+      "rsi_at_entry": 18.7946
     }
   ],
-  "closed_trade_count": 67
+  "closed_trade_count": 68
 }

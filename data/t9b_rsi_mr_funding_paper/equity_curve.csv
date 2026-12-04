@@ -29,3 +29,5 @@ exit_date,symbol,entry_date,bars_held,gross_r,pnl_usdt,equity,dd_pct,exit_reason
 2026-11-15,IMXUSDT,2026-11-01,14,-1.0,-19.4999,10377.3132,-0.1876,safety_stop
 2026-11-15,SOLUSDT,2026-11-12,3,-1.0,-27.2916,10350.0216,-0.4501,safety_stop
 2026-11-22,ZILUSDT,2026-11-15,7,-1.0,-33.961,10316.0606,-0.7767,safety_stop
+2026-12-03,FILUSDT,2026-11-15,18,-1.0,-33.961,10282.0996,-1.1034,safety_stop
+2026-12-03,SOLUSDT,2026-11-15,18,-1.0,-33.961,10248.1386,-1.43,safety_stop

@@ -1,192 +1,160 @@
 {
   "system_name": "MomentumFactor_Lb20_L20_S10_Biweekly_T9B",
   "created_utc": "2026-06-07T14:05:11.980206",
-  "last_run_date": "2026-12-03",
-  "last_rebal_date": "2026-11-20",
-  "paper_equity_usdt": 10686.5635,
+  "last_run_date": "2026-12-04",
+  "last_rebal_date": "2026-12-04",
+  "paper_equity_usdt": 10771.2112,
   "peak_equity_usdt": 11487.9734,
-  "drawdown_pct": -6.9761,
+  "drawdown_pct": -6.2392,
   "kill_switch_triggered": false,
-  "total_rebal_count": 11,
+  "total_rebal_count": 12,
   "long_positions": [
     {
       "symbol": "DODOXUSDT",
       "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.030622,
-      "quantity": 19085.01866592,
-      "notional": 584.4214
+      "entry_date": "2026-12-04",
+      "entry_price": 0.038819,
+      "quantity": 22761.42908433,
+      "notional": 883.5759
     },
     {
-      "symbol": "BTCDOMUSDT",
+      "symbol": "GMXUSDT",
       "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 5714.9,
-      "quantity": 0.10226276,
-      "notional": 584.4214
-    },
-    {
-      "symbol": "INJUSDT",
-      "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 7.097,
-      "quantity": 82.34767389,
-      "notional": 584.4214
-    },
-    {
-      "symbol": "PROMUSDT",
-      "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 5.548,
-      "quantity": 105.33912069,
-      "notional": 584.4214
-    },
-    {
-      "symbol": "RAYSOLUSDT",
-      "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 1.3885,
-      "quantity": 420.9012903,
-      "notional": 584.4214
-    },
-    {
-      "symbol": "XMRUSDT",
-      "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 498.02,
-      "quantity": 1.1734899,
-      "notional": 584.4214
-    },
-    {
-      "symbol": "MAGICUSDT",
-      "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.06926,
-      "quantity": 8438.08030014,
-      "notional": 584.4214
-    },
-    {
-      "symbol": "QNTUSDT",
-      "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 149.54,
-      "quantity": 3.90812787,
-      "notional": 584.4214
-    },
-    {
-      "symbol": "BEAMXUSDT",
-      "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.003524,
-      "quantity": 165840.36367417,
-      "notional": 584.4214
+      "entry_date": "2026-12-04",
+      "entry_price": 8.229,
+      "quantity": 107.37342516,
+      "notional": 883.5759
     },
     {
       "symbol": "NEARUSDT",
       "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 3.206,
-      "quantity": 182.28990692,
-      "notional": 584.4214
+      "entry_date": "2026-12-04",
+      "entry_price": 3.488,
+      "quantity": 253.31878315,
+      "notional": 883.5759
     },
     {
       "symbol": "ZECUSDT",
       "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 894.08,
-      "quantity": 0.65365677,
-      "notional": 584.4214
+      "entry_date": "2026-12-04",
+      "entry_price": 943.92,
+      "quantity": 0.93607076,
+      "notional": 883.5759
     },
     {
-      "symbol": "GTCUSDT",
+      "symbol": "RAYSOLUSDT",
       "side": "LONG",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.1434,
-      "quantity": 4075.46333046,
-      "notional": 584.4214
+      "entry_date": "2026-12-04",
+      "entry_price": 1.3073,
+      "quantity": 675.87846372,
+      "notional": 883.5759
+    },
+    {
+      "symbol": "QNTUSDT",
+      "side": "LONG",
+      "entry_date": "2026-12-04",
+      "entry_price": 136.25,
+      "quantity": 6.48496085,
+      "notional": 883.5759
+    },
+    {
+      "symbol": "INJUSDT",
+      "side": "LONG",
+      "entry_date": "2026-12-04",
+      "entry_price": 6.298,
+      "quantity": 140.29468333,
+      "notional": 883.5759
+    },
+    {
+      "symbol": "BEAMXUSDT",
+      "side": "LONG",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.003395,
+      "quantity": 260258.00165673,
+      "notional": 883.5759
     }
   ],
   "short_positions": [
     {
       "symbol": "KAVAUSDT",
       "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.02872,
-      "quantity": 24418.72318612,
-      "notional": 701.3057
+      "entry_date": "2026-12-04",
+      "entry_price": 0.02782,
+      "quantity": 25408.36565419,
+      "notional": 706.8607
     },
     {
-      "symbol": "ENAUSDT",
+      "symbol": "ZILUSDT",
       "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.10481,
-      "quantity": 6691.21009355,
-      "notional": 701.3057
+      "entry_date": "2026-12-04",
+      "entry_price": 0.000821,
+      "quantity": 860975.31364151,
+      "notional": 706.8607
     },
     {
-      "symbol": "TRUMPUSDT",
+      "symbol": "RIFUSDT",
       "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.951,
-      "quantity": 737.44030484,
-      "notional": 701.3057
+      "entry_date": "2026-12-04",
+      "entry_price": 0.03171,
+      "quantity": 22291.41382844,
+      "notional": 706.8607
     },
     {
-      "symbol": "THEUSDT",
+      "symbol": "ZROUSDT",
       "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.02935,
-      "quantity": 23894.57342097,
-      "notional": 701.3057
+      "entry_date": "2026-12-04",
+      "entry_price": 0.9179,
+      "quantity": 770.08468515,
+      "notional": 706.8607
     },
     {
-      "symbol": "PENGUUSDT",
+      "symbol": "BLURUSDT",
       "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.004592,
-      "quantity": 152723.37323723,
-      "notional": 701.3057
-    },
-    {
-      "symbol": "AVAUSDT",
-      "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.204,
-      "quantity": 3437.77318581,
-      "notional": 701.3057
-    },
-    {
-      "symbol": "OPUSDT",
-      "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.07494,
-      "quantity": 9358.22964912,
-      "notional": 701.3057
-    },
-    {
-      "symbol": "POPCATUSDT",
-      "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.0273,
-      "quantity": 25688.85457529,
-      "notional": 701.3057
-    },
-    {
-      "symbol": "ARCUSDT",
-      "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.02681,
-      "quantity": 26158.36366674,
-      "notional": 701.3057
+      "entry_date": "2026-12-04",
+      "entry_price": 0.003812,
+      "quantity": 185430.41251303,
+      "notional": 706.8607
     },
     {
       "symbol": "EIGENUSDT",
       "side": "SHORT",
-      "entry_date": "2026-11-20",
-      "entry_price": 0.1249,
-      "quantity": 5614.93778947,
-      "notional": 701.3057
+      "entry_date": "2026-12-04",
+      "entry_price": 0.0908,
+      "quantity": 7784.80982929,
+      "notional": 706.8607
+    },
+    {
+      "symbol": "RVNUSDT",
+      "side": "SHORT",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.000756,
+      "quantity": 935000.96891492,
+      "notional": 706.8607
+    },
+    {
+      "symbol": "BATUSDT",
+      "side": "SHORT",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.06996,
+      "quantity": 10103.78405517,
+      "notional": 706.8607
+    },
+    {
+      "symbol": "FLOWUSDT",
+      "side": "SHORT",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.01297,
+      "quantity": 54499.67097145,
+      "notional": 706.8607
+    },
+    {
+      "symbol": "ONEUSDT",
+      "side": "SHORT",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.0008905,
+      "quantity": 793779.59853979,
+      "notional": 706.8607
     }
   ],
-  "_last_rebal_equity": 10686.563503319627
+  "_last_rebal_equity": 10771.211161899892
 }
