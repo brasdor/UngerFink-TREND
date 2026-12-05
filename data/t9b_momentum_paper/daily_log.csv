@@ -161,3 +161,4 @@ run_date,event,detail,equity
 2026-12-01,MTM,"MTM  unrealized_pnl=$-145.68  (-1.36%)  mtm_equity=$10,540.89  days_since_rebal=11",10540.8866
 2026-12-03,MTM,"MTM  unrealized_pnl=$-80.87  (-0.76%)  mtm_equity=$10,605.70  days_since_rebal=13",10605.6964
 2026-12-04,REBAL,"REBAL #12  L=8 (1 new 7 held 5 closed)  S=10 (8 new 2 held 8 closed)  pnl=$+95.57  cost=0.101%  eq=$10,771.21",10771.2112
+2026-12-05,MTM,"MTM  unrealized_pnl=$+228.82  (+2.12%)  mtm_equity=$11,000.03  days_since_rebal=1",11000.0296

@@ -1,29 +1,12 @@
 {
   "system_name": "TREND_1D_DONCHIAN_EXITV2_T9B",
   "created_utc": "2026-05-30T22:46:19.996708+00:00",
-  "last_run_date": "2026-12-03",
-  "paper_equity_usdt": 10016.0707,
+  "last_run_date": "2026-12-04",
+  "paper_equity_usdt": 10010.163700000001,
   "peak_equity_usdt": 10215.8963,
-  "drawdown_pct": -1.956,
+  "drawdown_pct": -2.0138,
   "kill_switch_triggered": false,
   "open_positions": [
-    {
-      "position_id": "JST_USDT_20261109",
-      "symbol": "JST/USDT",
-      "entry_date": "2026-11-09",
-      "entry_price": 0.14505,
-      "initial_stop": 0.137142,
-      "current_stop": 0.137142,
-      "initial_risk_per_unit": 0.007908,
-      "risk_amount_usdt": 8.7640618625,
-      "qty": 1108.2526381512394,
-      "highest_high_since_entry": 0.1763,
-      "max_favorable_r": 3.9516944865958523,
-      "chandelier_active": false,
-      "chandelier_activated_date": null,
-      "atr_at_entry": 0.003954,
-      "donchian_entry_level": 0.14462
-    },
     {
       "position_id": "ICX_USDT_20261125",
       "symbol": "ICX/USDT",
@@ -42,5 +25,5 @@
       "donchian_entry_level": 0.1071
     }
   ],
-  "closed_trade_count": 18
+  "closed_trade_count": 19
 }

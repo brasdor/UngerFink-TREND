@@ -1,38 +1,12 @@
 {
   "system_name": "MR_RSI14_1D_T9B",
   "created_utc": "2026-06-01T09:28:48.389060+00:00",
-  "last_run_date": "2026-12-03",
-  "paper_equity_usdt": 9785.676699999995,
+  "last_run_date": "2026-12-04",
+  "paper_equity_usdt": 9623.170999999997,
   "peak_equity_usdt": 10151.735099999996,
-  "drawdown_pct": -3.6059,
+  "drawdown_pct": -5.2066,
   "kill_switch_triggered": false,
   "open_positions": [
-    {
-      "position_id": "1MBABYDOGEUSDT_20261115",
-      "symbol": "1MBABYDOGEUSDT",
-      "entry_date": "2026-11-15",
-      "entry_price": 0.0002596,
-      "stop_loss": 0.00020766,
-      "initial_risk_per_unit": 5.194e-05,
-      "risk_amount_usdt": 32.824147453124986,
-      "qty": 631962.7927055253,
-      "bars_held": 18,
-      "atr_at_entry": 1.731e-05,
-      "rsi_at_entry": 24.5874
-    },
-    {
-      "position_id": "BNTUSDT_20261115",
-      "symbol": "BNTUSDT",
-      "entry_date": "2026-11-15",
-      "entry_price": 0.2302,
-      "stop_loss": 0.18792078,
-      "initial_risk_per_unit": 0.04227922,
-      "risk_amount_usdt": 32.824147453124986,
-      "qty": 776.3659654346742,
-      "bars_held": 18,
-      "atr_at_entry": 0.01409307,
-      "rsi_at_entry": 24.2868
-    },
     {
       "position_id": "MEMEUSDT_20261117",
       "symbol": "MEMEUSDT",
@@ -42,7 +16,7 @@
       "initial_risk_per_unit": 8.578e-05,
       "risk_amount_usdt": 32.736983343749976,
       "qty": 381638.88253380713,
-      "bars_held": 16,
+      "bars_held": 17,
       "atr_at_entry": 2.859e-05,
       "rsi_at_entry": 24.401
     },
@@ -55,7 +29,7 @@
       "initial_risk_per_unit": 7.355e-05,
       "risk_amount_usdt": 32.36787159374998,
       "qty": 440079.8313222295,
-      "bars_held": 12,
+      "bars_held": 13,
       "atr_at_entry": 2.452e-05,
       "rsi_at_entry": 23.1612
     },
@@ -68,48 +42,9 @@
       "initial_risk_per_unit": 0.00413936,
       "risk_amount_usdt": 32.36787159374998,
       "qty": 7819.535288969788,
-      "bars_held": 12,
+      "bars_held": 13,
       "atr_at_entry": 0.00137979,
       "rsi_at_entry": 23.8178
-    },
-    {
-      "position_id": "1INCHUSDT_20261121",
-      "symbol": "1INCHUSDT",
-      "entry_date": "2026-11-21",
-      "entry_price": 0.06012,
-      "stop_loss": 0.04770078,
-      "initial_risk_per_unit": 0.01241922,
-      "risk_amount_usdt": 32.36787159374998,
-      "qty": 2606.2725029228873,
-      "bars_held": 12,
-      "atr_at_entry": 0.00413974,
-      "rsi_at_entry": 21.7132
-    },
-    {
-      "position_id": "1000SHIBUSDT_20261122",
-      "symbol": "1000SHIBUSDT",
-      "entry_date": "2026-11-22",
-      "entry_price": 0.003601,
-      "stop_loss": 0.00291862,
-      "initial_risk_per_unit": 0.00068238,
-      "risk_amount_usdt": 32.26166442187498,
-      "qty": 47278.150622636924,
-      "bars_held": 11,
-      "atr_at_entry": 0.00022746,
-      "rsi_at_entry": 24.7927
-    },
-    {
-      "position_id": "ENSUSDT_20261125",
-      "symbol": "ENSUSDT",
-      "entry_date": "2026-11-25",
-      "entry_price": 3.473,
-      "stop_loss": 2.61124892,
-      "initial_risk_per_unit": 0.86175108,
-      "risk_amount_usdt": 32.22790003124998,
-      "qty": 37.39815450100739,
-      "bars_held": 8,
-      "atr_at_entry": 0.28725036,
-      "rsi_at_entry": 24.2283
     },
     {
       "position_id": "ARKMUSDT_20261128",
@@ -120,7 +55,7 @@
       "initial_risk_per_unit": 0.01858677,
       "risk_amount_usdt": 21.477970499999987,
       "qty": 1155.5515293942944,
-      "bars_held": 5,
+      "bars_held": 6,
       "atr_at_entry": 0.00619559,
       "rsi_at_entry": 23.892
     },
@@ -133,10 +68,75 @@
       "initial_risk_per_unit": 0.0206555,
       "risk_amount_usdt": 32.109251671874986,
       "qty": 1554.513406689501,
-      "bars_held": 0,
+      "bars_held": 1,
       "atr_at_entry": 0.00688517,
       "rsi_at_entry": 18.7946
+    },
+    {
+      "position_id": "1000CATUSDT_20261204",
+      "symbol": "1000CATUSDT",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.001043,
+      "stop_loss": 0.00067601,
+      "initial_risk_per_unit": 0.00036699,
+      "risk_amount_usdt": 31.57602984374999,
+      "qty": 86040.57288686337,
+      "bars_held": 0,
+      "atr_at_entry": 0.00012233,
+      "rsi_at_entry": 23.8143
+    },
+    {
+      "position_id": "1000SATSUSDT_20261204",
+      "symbol": "1000SATSUSDT",
+      "entry_date": "2026-12-04",
+      "entry_price": 5.57e-06,
+      "stop_loss": 3.63e-06,
+      "initial_risk_per_unit": 1.94e-06,
+      "risk_amount_usdt": 31.57602984374999,
+      "qty": 16276304.043170096,
+      "bars_held": 0,
+      "atr_at_entry": 6.5e-07,
+      "rsi_at_entry": 24.6124
+    },
+    {
+      "position_id": "1000SHIBUSDT_20261204",
+      "symbol": "1000SHIBUSDT",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.00295,
+      "stop_loss": 0.00218076,
+      "initial_risk_per_unit": 0.00076924,
+      "risk_amount_usdt": 31.57602984374999,
+      "qty": 41048.34621672038,
+      "bars_held": 0,
+      "atr_at_entry": 0.00025641,
+      "rsi_at_entry": 21.2727
+    },
+    {
+      "position_id": "1000XECUSDT_20261204",
+      "symbol": "1000XECUSDT",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.004132,
+      "stop_loss": 0.00306312,
+      "initial_risk_per_unit": 0.00106888,
+      "risk_amount_usdt": 31.57602984374999,
+      "qty": 29541.2299264183,
+      "bars_held": 0,
+      "atr_at_entry": 0.00035629,
+      "rsi_at_entry": 24.6486
+    },
+    {
+      "position_id": "1INCHUSDT_20261204",
+      "symbol": "1INCHUSDT",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.04562,
+      "stop_loss": 0.03336708,
+      "initial_risk_per_unit": 0.01225292,
+      "risk_amount_usdt": 31.57602984374999,
+      "qty": 2577.020811671829,
+      "bars_held": 0,
+      "atr_at_entry": 0.00408431,
+      "rsi_at_entry": 14.9806
     }
   ],
-  "closed_trade_count": 68
+  "closed_trade_count": 73
 }

@@ -9396,3 +9396,73 @@ run_date,event,symbol,detail
 2026-12-03,SIGNAL_SKIPPED,ZECUSDT,duplicate_cross_system
 2026-12-03,SIGNAL_SKIPPED,ZILUSDT,duplicate_cross_system
 2026-12-03,SIGNAL_SKIPPED,ZROUSDT,duplicate_cross_system
+2026-12-04,EXIT,IDUSDT,"reason=safety_stop  bars=19  R=-1.000  pnl=$-33.96  equity=$10,214.18"
+2026-12-04,EXIT,MOVEUSDT,"reason=safety_stop  bars=19  R=-1.000  pnl=$-33.96  equity=$10,180.22"
+2026-12-04,EXIT,APTUSDT,"reason=safety_stop  bars=16  R=-1.000  pnl=$-33.96  equity=$10,146.26"
+2026-12-04,EXIT,API3USDT,"reason=safety_stop  bars=15  R=-1.000  pnl=$-33.96  equity=$10,112.29"
+2026-12-04,EXIT,LPTUSDT,"reason=safety_stop  bars=15  R=-1.000  pnl=$-33.96  equity=$10,078.33"
+2026-12-04,EXIT,BICOUSDT,"reason=safety_stop  bars=13  R=-1.000  pnl=$-33.96  equity=$10,044.37"
+2026-12-04,EXIT,C98USDT,"reason=safety_stop  bars=13  R=-1.000  pnl=$-33.96  equity=$10,010.41"
+2026-12-04,EXIT,CFXUSDT,"reason=safety_stop  bars=13  R=-1.000  pnl=$-33.96  equity=$9,976.45"
+2026-12-04,EXIT,CHZUSDT,"reason=safety_stop  bars=13  R=-1.000  pnl=$-33.96  equity=$9,942.49"
+2026-12-04,EXIT,CRVUSDT,"reason=safety_stop  bars=13  R=-1.000  pnl=$-33.96  equity=$9,908.53"
+2026-12-04,EXIT,DOTUSDT,"reason=safety_stop  bars=13  R=-1.000  pnl=$-33.96  equity=$9,874.57"
+2026-12-04,SIGNAL_SKIPPED,1000CATUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,1000CHEEMSUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,1000FLOKIUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,1000SATSUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,1000SHIBUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,1000XECUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,1INCHUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,AGLDUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,APEUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,ARKMUSDT,duplicate_cross_system
+2026-12-04,ENTRY,ARKUSDT,"RSI=19.0  funding=-0.000013  price=0.1018  stop=0.0800391  risk=$32.40  equity=$9,874.57"
+2026-12-04,SIGNAL_SKIPPED,ARPAUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,ARUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,AVAAIUSDT,duplicate_cross_system
+2026-12-04,ENTRY,AVAXUSDT,"RSI=18.4  funding=-0.000076  price=5.438  stop=4.40299  risk=$32.40  equity=$9,874.57"
+2026-12-04,SIGNAL_SKIPPED,AXLUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,BATUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,BEAMXUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,BLURUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,BNTUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,CAKEUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,CHRUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,CTSIUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,DASHUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,DODOXUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,EGLDUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,EIGENUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,ENSUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,FLOWUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,GLMUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,GMXUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,HBARUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,INJUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,IOTAUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,IOTXUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,JOEUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,KAVAUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,KSMUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,LTCUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,MEMEUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,MINAUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,NEARUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,ONEUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,QNTUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,RAYSOLUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,RIFUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,RONINUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,RSRUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,RVNUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,STXUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,SUNUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,TRXUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,WLDUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,XLMUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,XRPUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,YFIUSDT,arbitrator: system_heat_exceeded  sys_heat=506  adding=32  limit=512
+2026-12-04,SIGNAL_SKIPPED,ZECUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,ZILUSDT,duplicate_cross_system
+2026-12-04,SIGNAL_SKIPPED,ZROUSDT,duplicate_cross_system
