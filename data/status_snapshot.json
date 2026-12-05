@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-04T19:39:32.026676+00:00",
+  "generated_utc": "2026-12-05T19:09:40.185680+00:00",
   "regime": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "trend": "BEAR",
     "funding": "LOW",
     "vol_multiplier": 1.25,
@@ -18,23 +18,23 @@
   "systems": {
     "S1": {
       "label": "Donchian",
-      "equity": 10016.0707,
-      "open_positions": 2,
-      "closed_trades": 18,
+      "equity": 10010.1637,
+      "open_positions": 1,
+      "closed_trades": 19,
       "kill_switch": false,
-      "unrealized_pnl": 6.23,
-      "today_realized_pnl": 0.0,
-      "last_run_date": "2026-12-03"
+      "unrealized_pnl": -1.23,
+      "today_realized_pnl": -5.907,
+      "last_run_date": "2026-12-04"
     },
     "S2": {
       "label": "RSI-MR",
-      "equity": 9785.6767,
+      "equity": 9623.171,
       "open_positions": 10,
-      "closed_trades": 68,
+      "closed_trades": 73,
       "kill_switch": false,
-      "unrealized_pnl": 0.8700000000000054,
-      "today_realized_pnl": -32.8241,
-      "last_run_date": "2026-12-03"
+      "unrealized_pnl": -57.38999999999999,
+      "today_realized_pnl": -162.5057,
+      "last_run_date": "2026-12-04"
     },
     "S3": {
       "label": "ConsecDown",
@@ -44,7 +44,7 @@
       "kill_switch": false,
       "unrealized_pnl": 0.0,
       "today_realized_pnl": 0.0,
-      "last_run_date": "2026-12-03"
+      "last_run_date": "2026-12-04"
     },
     "S5": {
       "label": "Momentum",
@@ -52,39 +52,39 @@
       "open_positions": 18,
       "closed_trades": 12,
       "kill_switch": false,
-      "unrealized_pnl": 0.0,
-      "today_realized_pnl": 84.6477,
-      "last_run_date": "2026-12-04"
+      "unrealized_pnl": 228.81839999999997,
+      "today_realized_pnl": 0.0,
+      "last_run_date": "2026-12-05"
     },
     "S6": {
       "label": "VolContraction",
-      "equity": 9791.2802,
-      "open_positions": 0,
-      "closed_trades": 197,
+      "equity": 9621.0568,
+      "open_positions": 7,
+      "closed_trades": 201,
       "kill_switch": false,
-      "unrealized_pnl": 0.0,
-      "today_realized_pnl": 0.0,
-      "last_run_date": "2026-12-03"
+      "unrealized_pnl": 1107.6118,
+      "today_realized_pnl": -170.2234,
+      "last_run_date": "2026-12-04"
     },
     "S7": {
       "label": "MACross",
-      "equity": 9541.3468,
-      "open_positions": 6,
-      "closed_trades": 214,
+      "equity": 9416.6637,
+      "open_positions": 8,
+      "closed_trades": 217,
       "kill_switch": false,
-      "unrealized_pnl": 209.9228,
-      "today_realized_pnl": 0.0,
-      "last_run_date": "2026-12-03"
+      "unrealized_pnl": 1345.0891,
+      "today_realized_pnl": -124.6831,
+      "last_run_date": "2026-12-04"
     },
     "S8": {
       "label": "RSI-MR-Funding",
-      "equity": 10248.1386,
-      "open_positions": 13,
-      "closed_trades": 32,
+      "equity": 9874.5676,
+      "open_positions": 4,
+      "closed_trades": 43,
       "kill_switch": false,
-      "unrealized_pnl": -93.3246,
-      "today_realized_pnl": -67.922,
-      "last_run_date": "2026-12-03"
+      "unrealized_pnl": -32.0624,
+      "today_realized_pnl": -373.571,
+      "last_run_date": "2026-12-04"
     },
     "Candidate12": {
       "label": "Candidate 12",
@@ -92,9 +92,9 @@
       "open_positions": 20,
       "closed_trades": 81,
       "kill_switch": false,
-      "unrealized_pnl": -1872.1599999999999,
+      "unrealized_pnl": -4248.57,
       "today_realized_pnl": 0.0,
-      "last_run_date": "2026-12-04"
+      "last_run_date": "2026-12-05"
     },
     "Candidate19": {
       "label": "Candidate 19",
@@ -102,13 +102,13 @@
       "open_positions": 20,
       "closed_trades": 74,
       "kill_switch": false,
-      "unrealized_pnl": -4871.94,
+      "unrealized_pnl": -7599.890000000001,
       "today_realized_pnl": 0.0,
-      "last_run_date": "2026-12-04"
+      "last_run_date": "2026-12-05"
     }
   },
   "alerts": {
-    "checked_utc": "2026-12-04T19:39:32.058890+00:00",
+    "checked_utc": "2026-12-05T19:09:40.203494+00:00",
     "missed_runs": [],
     "ohlcv_issues": [],
     "suppressed_symbols": [
